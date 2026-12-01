@@ -1,0 +1,7 @@
+# Python 3.13.9 (version of the submitted run, printed in notebook Section 0.1)
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.9
+scikit-learn==1.8.0
+nltk==3.9.2
+ipython==9.17.1
